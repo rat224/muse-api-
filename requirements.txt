@@ -1,0 +1,4 @@
+Flask==2.3.2
+tensorflow==2.15.0
+tensorflow-hub==0.15.0
+gunicorn==21.2.0
